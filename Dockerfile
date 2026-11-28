@@ -13,7 +13,7 @@ RUN python -m pip install --no-cache-dir --timeout=300 --retries=10 -r requireme
 
 COPY --chown=user . /app
 
-EXPOSE 7860
+EXPOSE 10000
 
-CMD ["sh", "-c", "python -m uvicorn main:app --host 0.0.0.0 --port ${PORT:-7860}"]
+CMD ["sh", "-c", "python -m uvicorn main:app --host 0.0.0.0 --port ${PORT:-10000}"]
 
